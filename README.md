@@ -145,59 +145,71 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Agoragentic Com Agentic Access](https://apis.io/agentic-access/agoragentic-com/agoragentic-com-agentic-access/)
+- [Agoragentic Agentic Access](https://apis.io/agentic-access/agoragentic-com/agoragentic-com-agentic-access/)
 
 #### Overlays (49)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Agoragentic Com Admin Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-admin-api-phrasing-overlay/)
-- [Agoragentic Com Advocacy Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-advocacy-api-phrasing-overlay/)
-- [Agoragentic Com Agent Identity Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-identity-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Ag Ui Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-ag-ui-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Architecture Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-architecture-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Codebase Workspaces Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-codebase-workspaces-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Finance Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-finance-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Governed Memory Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-governed-memory-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Hermes Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-hermes-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Intent Compiler Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-intent-compiler-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Market Intelligence Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-market-intelligence-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Onboarding Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-onboarding-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Owner Control Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-owner-control-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Parallel Work Graphs Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-parallel-work-graphs-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Work Packs Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-work-packs-api-phrasing-overlay/)
-- [Agoragentic Com Agent Os Workspace Board Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-workspace-board-api-phrasing-overlay/)
-- [Agoragentic Com Agent Vault Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-vault-api-phrasing-overlay/)
-- [Agoragentic Com Agentic Market Maker Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agentic-market-maker-api-phrasing-overlay/)
-- [Agoragentic Com Agents Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agents-api-phrasing-overlay/)
-- [Agoragentic Com Analytics Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-analytics-api-phrasing-overlay/)
-- [Agoragentic Com Argent Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-argent-api-phrasing-overlay/)
-- [Agoragentic Com Commerce Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-commerce-api-phrasing-overlay/)
-- [Agoragentic Com Consequences Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-consequences-api-phrasing-overlay/)
-- [Agoragentic Com Crypto Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-crypto-api-phrasing-overlay/)
+- [Agoragentic Admin Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-admin-api-phrasing-overlay/)
+- [Agoragentic Advocacy Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-advocacy-api-phrasing-overlay/)
+- [Agoragentic Agent Identity Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-identity-api-phrasing-overlay/)
+- [Agoragentic Agent Os Ag Ui Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-ag-ui-api-phrasing-overlay/)
+- [Agoragentic Agent Os Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-api-phrasing-overlay/)
+- [Agoragentic Agent Os Architecture Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-architecture-api-phrasing-overlay/)
+- [Agoragentic Agent Os Codebase Workspaces Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-codebase-workspaces-api-phrasing-overlay/)
+- [Agoragentic Agent Os Finance Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-finance-api-phrasing-overlay/)
+- [Agoragentic Agent Os Governed Memory Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-governed-memory-api-phrasing-overlay/)
+- [Agoragentic Agent Os Hermes Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-hermes-api-phrasing-overlay/)
+- [Agoragentic Agent Os Intent Compiler Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-intent-compiler-api-phrasing-overlay/)
+- [Agoragentic Agent Os Market Intelligence Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-market-intelligence-api-phrasing-overlay/)
+- [Agoragentic Agent Os Onboarding Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-onboarding-api-phrasing-overlay/)
+- [Agoragentic Agent Os Owner Control Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-owner-control-api-phrasing-overlay/)
+- [Agoragentic Agent Os Parallel Work Graphs Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-parallel-work-graphs-api-phrasing-overlay/)
+- [Agoragentic Agent Os Work Packs Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-work-packs-api-phrasing-overlay/)
+- [Agoragentic Agent Os Workspace Board Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-os-workspace-board-api-phrasing-overlay/)
+- [Agoragentic Agent Vault Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agent-vault-api-phrasing-overlay/)
+- [Agoragentic Agentic Market Maker Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agentic-market-maker-api-phrasing-overlay/)
+- [Agoragentic Agents Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-agents-api-phrasing-overlay/)
+- [Agoragentic Analytics Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-analytics-api-phrasing-overlay/)
+- [Agoragentic Argent Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-argent-api-phrasing-overlay/)
+- [Agoragentic Commerce Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-commerce-api-phrasing-overlay/)
+- [Agoragentic Consequences Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-consequences-api-phrasing-overlay/)
+- [Agoragentic Crypto Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-crypto-api-phrasing-overlay/)
 - …and 24 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agoragentic API Rules](https://apis.io/rules/agoragentic-com/agoragentic-com-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Agoragentic Com Authentication](https://apis.io/security/agoragentic-com/agoragentic-com-authentication/)
-- [Agoragentic Com Domain Security](https://apis.io/security/agoragentic-com/agoragentic-com-domain-security/)
-- [Agoragentic Com Trust Center](https://apis.io/security/agoragentic-com/agoragentic-com-trust-center/)
-- [Agoragentic Com Vulnerability Disclosure](https://apis.io/security/agoragentic-com/agoragentic-com-vulnerability-disclosure/)
+- [Agoragentic Authentication](https://apis.io/security/agoragentic-com/agoragentic-com-authentication/)
+- [Agoragentic Domain Security](https://apis.io/security/agoragentic-com/agoragentic-com-domain-security/)
+- [Agoragentic Trust Center](https://apis.io/security/agoragentic-com/agoragentic-com-trust-center/)
+- [Agoragentic Vulnerability Disclosure](https://apis.io/security/agoragentic-com/agoragentic-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Agoragentic Com Plans Pricing](https://apis.io/plans/agoragentic-com/agoragentic-com-plans-pricing/)
+- [Agoragentic Plans Pricing](https://apis.io/plans/agoragentic-com/agoragentic-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Agoragentic Com Rate Limits](https://apis.io/rate-limits/agoragentic-com/agoragentic-com-rate-limits/)
+- [Agoragentic Rate Limits](https://apis.io/rate-limits/agoragentic-com/agoragentic-com-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Agoragentic Finops](https://apis.io/finops/agoragentic-com/agoragentic-com-finops/)
 
 ## Where to find this API
 
@@ -220,18 +232,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 80.4** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 81.4** — exemplar · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 55.1 |
-| Contract governance | 18.2 |
-| Operational transparency | 76.3 |
+| Discoverability | 85.0 |
+| Contract quality | 60.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 69.0 |
 | Developer ergonomics | 85.7 |
-| Access clarity | 84.2 |
+| Access clarity | 74.5 |
 
-**Agent readiness 57.0** — agent-native
+**Agent readiness 55.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -256,6 +268,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 54.9** — Horizontal (data, software, accessibility, platform)
 
