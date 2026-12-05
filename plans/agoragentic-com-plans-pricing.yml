@@ -1,0 +1,59 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://agoragentic.com/pricing/
+sources:
+- https://agoragentic.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T120612
+  grounding: every price_text was found verbatim in the fetched page text
+audience: developer-api
+pricing_basis: per-call
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: Only a $0 free discovery tier is numerically priced; marketplace listing prices and Agent OS hosting
+  plans are published elsewhere per listing.
+plan_count: 2
+currency: USD
+plans:
+- name: Public discovery
+  price_text: 'Public discovery: $0'
+  price: 0
+  currency: USD
+  period: none
+  included_quota: read public health, browse the catalog, inspect API contracts, or run the read-only
+    direct echo check
+- name: Marketplace services
+  price_text: Prices and billing units are specific to each listing.
+  period: per-use
+  unit: per-call, per-token, per-minute, per-result, per-event
+rate_limit_statements:
+- Normal abuse prevention and rate limits still apply.
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - free
+  - metered
+  units:
+  - token
+  plans:
+  - name: Public discovery
+    access: other
+    model: free
+    model_how: derived
+    units: []
+    periods:
+    - none
+  - name: Marketplace services
+    access: other
+    model: metered
+    model_how: derived
+    units:
+    - token
+    periods:
+    - other
