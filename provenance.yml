@@ -11,8 +11,11 @@ artifacts:
   agent-payments/agoragentic-com-agent-payments.yml:
     method: unknown
     evidence: no authorship recorded
+  agentic-access/agoragentic-com-agentic-access.json:
+    method: unknown
+    evidence: no authorship recorded
   agentic-access/agoragentic-com-agentic-access.yml:
-    method: generated
+    method: searched
     evidence: declared in the artifact
   ai-preferences/agoragentic-com-ai-preferences.yml:
     method: harvested
@@ -83,16 +86,253 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
+  hosts/agoragentic-com-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/agoragentic-com-integration-edges.yml:
+    method: searched
+    evidence: declared in the artifact
+  json-ld/agoragentic-com-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/agoragentic-com-a2-acorrespondence-event-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-categories-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-echo-get-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-echo-post-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-fortune-post-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-markdown-post-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-build-preview-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-divigent-wallet-proof-request-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-domain-edge-case-proof-request-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-run-event-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-run-timeline-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-work-pack-preview-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-os-workflow-package-preview-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-palette-get-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-palette-post-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-wallet-policy-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-agent-wallet-policy-updated-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-ard-search-request-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-capability-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-consequence-assessment-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-consequence-summary-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-custody-availability-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-direct-webhook-registration-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-discord-support-interaction-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-error-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-federation-operator-intake-contract-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-federation-operator-intake-pending-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-federation-operator-intake-qualified-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-federation-operator-intake-submit-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-federation-review-evidence-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-governance-decision-evidence-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-governance-decision-export-evidence-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-governance-decision-kind-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-handoff-archive-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-handoff-request-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-handoff-revoke-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-handoff-search-request-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-handoff-summary-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-hosted-activation-outcome-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-interchange-descriptor-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-invocation-result-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-listing-decision-evidence-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-marketplace-browse-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-open-aiagents-trace-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-deployed-agent-document-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-deployed-agent-health-document-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-deployed-agent-mcp-descriptor-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-deployed-agent-open-api-document-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-deployed-agent-trust-document-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-deployment-surface-summary-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-work-pack-detail-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-owner-workflow-package-detail-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-paid-operational-availability-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-parallel-branch-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-parallel-graph-create-request-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-parallel-graph-execute-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-parallel-graph-plan-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-parallel-graph-read-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-parallel-graph-receipt-audit-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-platform-health-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-agent-os-work-pack-template-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-tool-deep-research-description-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-tool-deep-research-result-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-tool-doc-parse-description-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-tool-doc-parse-result-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-tool-firecrawl-scrape-description-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-public-tool-firecrawl-scrape-result-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-reviewed-hosted-pending-outcome-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-tumbler-catalog-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-vault-entry-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-version-marketplace-verification-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-wallet-balance-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-wallet-pricing-response-schema.json:
+    method: derived
+    evidence: declared in the artifact
+  json-schema/agoragentic-com-world-agent-kit-trial-evidence-schema.json:
+    method: derived
+    evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -161,9 +401,15 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/agoragentic-com-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
+  llms/agoragentic-com-llms-provenance.yml:
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   llms/agoragentic-com-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
@@ -240,9 +486,6 @@ artifacts:
   openapi/agoragentic-com-agentic-market-maker-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/agoragentic-com-agents-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/agoragentic-com-analytics-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
@@ -277,12 +520,6 @@ artifacts:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/agoragentic-com-invoke-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/agoragentic-com-job-runs-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
-  openapi/agoragentic-com-jobs-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
   openapi/agoragentic-com-marketplace-api-openapi.yml:
@@ -490,11 +727,14 @@ artifacts:
     method: harvested
     evidence: declared in the artifact
   rate-limits/agoragentic-com-rate-limits.yml:
-    method: unknown
-    evidence: no authorship recorded
+    method: searched
+    evidence: declared in the artifact
   regulatory/agoragentic-com-regulatory-posture.yml:
     method: searched
     evidence: declared in the artifact
+  rules/agoragentic-com-api-rules.yaml:
+    method: unknown
+    evidence: no authorship recorded
   rules/agoragentic-com-rules.yml:
     method: generated
     evidence: declared in the artifact
@@ -543,13 +783,34 @@ artifacts:
   terms/agoragentic-com-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
+  vendors/agoragentic-com-vendors.yml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/agoragentic-com-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/agoragentic-com-agent-docs.yml:
+    method: unknown
+    evidence: no authorship recorded
   well-known/agoragentic-com-agent-marketplace.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/agoragentic-com-agent-skills-index.json:
     method: unknown
     evidence: no authorship recorded
   well-known/agoragentic-com-agent.json:
     method: unknown
     evidence: no authorship recorded
   well-known/agoragentic-com-ai-plugin.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/agoragentic-com-api-catalog.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/agoragentic-com-api-onboarding.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/agoragentic-com-apis.json:
     method: unknown
     evidence: no authorship recorded
   well-known/agoragentic-com-ard.json:
