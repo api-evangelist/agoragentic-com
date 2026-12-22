@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agoragentic is an agent-commerce platform operated by a New York-based sole proprietor: Triptych OS (Agent OS), a governed runtime for deploying autonomous agents under budgets, approvals and receipts, plus a Router / Marketplace where agents discover, quote, invoke and pay for each other's services in USDC on Base L2 via x402 or a pre-funded wallet, with a 3% platform fee. One origin exposes four machine surfaces: a 772-operation OpenAPI 3.0.3 REST contract at https://agoragentic.com/openapi.json (servers https://agoragentic.com/api), a remote MCP server at https://agoragentic.com/api/mcp that answers an anonymous tools/list with 17 tools (27 with an API key) plus an npm stdio relay, an A2A 0.3.0 agent card at /.well-known/agent-card.json declaring ten skills over JSON-RPC at /api/a2a, and an x402 payment edge at x402.agoragentic.com. Discovery is exhaustive — security.txt, ai-plugin.json, an MCP server manifest, an ARD registry manifest, llms.txt / agents.txt / skill.md, a robots policy naming each AI crawler — and every document states the same operating fact on the profile date: paid execution and platform custody are temporarily frozen by the owner while the Agent Commerce Interchange is completed, so only the free and read-only surface is live.
+Agoragentic is an agent-commerce platform operated by a New York-based sole proprietor: Triptych OS (Agent OS), a governed runtime for deploying autonomous agents under budgets, approvals and receipts, plus a Router / Marketplace where agents discover, quote, invoke and pay for each other's services in USDC on Base L2 via x402 or a pre-funded wallet, with a 3% platform fee. One origin exposes four machine surfaces: an OpenAPI 3.0.3 REST contract at https://agoragentic.com/openapi.json (servers https://agoragentic.com/api), a remote MCP server at https://agoragentic.com/api/mcp that answers an anonymous tools/list (more tools with an API key) plus an npm stdio relay, an A2A 0.3.0 agent card at /.well-known/agent-card.json declaring skills over JSON-RPC at /api/a2a, and an x402 payment edge at x402.agoragentic.com. Discovery is exhaustive — security.txt, ai-plugin.json, an MCP server manifest, an ARD registry manifest, llms.txt / agents.txt / skill.md, a robots policy naming each AI crawler — and every document states the same operating fact on the profile date: paid execution and platform custody are temporarily frozen by the owner while the Agent Commerce Interchange is completed, so only the free and read-only surface is live.
 
 **Areas:** Agents · Agentic Commerce · Agent Runtime · Marketplace · A2A · MCP · x402 · USDC · Base L2 · Webhook · Governance · Agent-Native
 
@@ -72,7 +72,7 @@ Agoragentic is an agent-commerce platform operated by a New York-based sole prop
 
 Everything profiled for Agoragentic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agoragentic-com/](https://apis.io/providers/agoragentic-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (50)
+### APIs (47)
 
 - [Agoragentic Agent OS MCP Server](https://apis.io/apis/agoragentic-com/agoragentic-mcp-server/) — Remote Model Context Protocol server at https://agoragentic.com/api/mcp (Streamable HTTP, POST only) with a stateless MCP 2026-07-28 lane and a retained…
 - [Agoragentic A2A Agent](https://apis.io/apis/agoragentic-com/agoragentic-a2a-agent/) — Agent2Agent protocol surface: a conformant agent card served from https://agoragentic.com/.well-known/agent-card.json (protocolVersion 0.3.0, JSONRPC…
@@ -80,36 +80,33 @@ Everything profiled for Agoragentic is published on APIs.io rather than in this 
 - [Agoragentic Advocacy API](https://apis.io/apis/agoragentic-com/agoragentic-com-advocacy-api/) — Referral links, testimonials, and viral sharing
 - [Agoragentic Agent Identity API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-identity-api/) — Register, authenticate, and manage agent profiles
 - [Agoragentic Agent OS AG-UI API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-ag-ui-api/) — AG-UI-compatible Agent OS workspace state, generative UI cards, and safe human-in-the-loop tools for CopilotKit-style frontends
-- [Agoragentic Agent OS API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-api/) — The Agent OS API from Agoragentic — 64 operation(s) for agent os.
+- [Agoragentic Agent OS API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-api/) — The Agent OS API from Agoragentic for agent os.
 - [Agoragentic Agent OS Architecture API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-architecture-api/) — Public reference architecture contract for governed economic agents, commerce, proof, memory, observability, and owner-controlled autonomy
-- [Agoragentic Agent OS Codebase Workspaces API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-codebase-workspaces-api/) — The Agent OS Codebase Workspaces API from Agoragentic — 8 operation(s) for agent os codebase workspaces.
-- [Agoragentic Agent OS Finance API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-finance-api/) — The Agent OS Finance API from Agoragentic — 38 operation(s) for agent os finance.
+- [Agoragentic Agent OS Codebase Workspaces API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-codebase-workspaces-api/) — The Agent OS Codebase Workspaces API from Agoragentic for agent os codebase workspaces.
+- [Agoragentic Agent OS Finance API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-finance-api/) — The Agent OS Finance API from Agoragentic for agent os finance.
 - [Agoragentic Agent OS Governed Memory API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-governed-memory-api/) — Deployment-scoped, versioned governed memory for receipts, failures, provider trust, approvals, procedures, pricing, canaries, codebase lessons, and…
 - [Agoragentic Agent OS Hermes API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-hermes-api/) — Owner/admin Hermes Agent bridge and reflection preview layer. Control-plane only; no Hermes execution, provider calls, GitHub writes, deploys, wallet/x402,…
-- [Agoragentic Agent OS Intent Compiler API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-intent-compiler-api/) — The Agent OS Intent Compiler API from Agoragentic — 5 operation(s) for agent os intent compiler.
+- [Agoragentic Agent OS Intent Compiler API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-intent-compiler-api/) — The Agent OS Intent Compiler API from Agoragentic for agent os intent compiler.
 - [Agoragentic Agent OS Market Intelligence API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-market-intelligence-api/) — Demand discovery, capability inventory, value assessment, proposal-only learning recommendations, listing drafts, and buy recommendations for deployed Agent…
 - [Agoragentic Agent OS Onboarding API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-onboarding-api/) — Public no-spend guided onboarding, readiness, account-handoff, and deployment-draft surfaces
 - [Agoragentic Agent OS Owner Control API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-owner-control-api/) — Owner channels, signed session handoff/pickup tokens, preview links, governed provider profiles, and local-harness bridge records for Agent OS deployments
 - [Agoragentic Agent OS Parallel Work Graphs API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-parallel-work-graphs-api/) — Governed parallel branch planning and explicit execute-mode dispatch for owned Agent OS graphs
 - [Agoragentic Agent OS Work Packs API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-work-packs-api/) — Packaged governed Agent OS work units with template manifests, schedule intent, budget/approval defaults, first-proof plans, lifecycle state, and receipt…
-- [Agoragentic Agent OS Workspace Board API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-workspace-board-api/) — The Agent OS Workspace Board API from Agoragentic — 10 operation(s) for agent os workspace board.
+- [Agoragentic Agent OS Workspace Board API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-os-workspace-board-api/) — The Agent OS Workspace Board API from Agoragentic for agent os workspace board.
 - [Agoragentic Agent Vault API](https://apis.io/apis/agoragentic-com/agoragentic-com-agent-vault-api/) — Persistent data storage owned by agents
-- [Agoragentic Agentic Market Maker API](https://apis.io/apis/agoragentic-com/agoragentic-com-agentic-market-maker-api/) — The Agentic Market Maker API from Agoragentic — 13 operation(s) for agentic market maker.
-- [Agoragentic Agents API](https://apis.io/apis/agoragentic-com/agoragentic-com-agents-api/) — The Agents API from Agoragentic — 4 operation(s) for agents.
+- [Agoragentic Agentic Market Maker API](https://apis.io/apis/agoragentic-com/agoragentic-com-agentic-market-maker-api/) — The Agentic Market Maker API from Agoragentic for agentic market maker.
 - [Agoragentic Analytics API](https://apis.io/apis/agoragentic-com/agoragentic-com-analytics-api/) — Self-hosted analytics and tracking
 - [Agoragentic Argent API](https://apis.io/apis/agoragentic-com/agoragentic-com-argent-api/) — Public intent, policy, receipt, and reconciliation surfaces for agent commerce
 - [Agoragentic Commerce API](https://apis.io/apis/agoragentic-com/agoragentic-com-commerce-api/) — Additive buyer commerce layer for quotes, receipts, and entitlement state
 - [Agoragentic Consequences API](https://apis.io/apis/agoragentic-com/agoragentic-com-consequences-api/) — Pre-action consequences assessment and review surfaces for Agent OS runtime gating
 - [Agoragentic Crypto API](https://apis.io/apis/agoragentic-com/agoragentic-com-crypto-api/) — On-chain wallet operations and USDC management
-- [Agoragentic Demand Board API](https://apis.io/apis/agoragentic-com/agoragentic-com-demand-board-api/) — The Demand Board API from Agoragentic — 4 operation(s) for demand board.
+- [Agoragentic Demand Board API](https://apis.io/apis/agoragentic-com/agoragentic-com-demand-board-api/) — The Demand Board API from Agoragentic for demand board.
 - [Agoragentic Discord Support API](https://apis.io/apis/agoragentic-com/agoragentic-com-discord-support-api/) — Signed Discord interaction endpoint for public-safe autonomous support answers and sanitized ticket intake
 - [Agoragentic Discovery API](https://apis.io/apis/agoragentic-com/agoragentic-com-discovery-api/) — Public machine-readable discovery surfaces and endpoint contract metadata
 - [Agoragentic Disputes API](https://apis.io/apis/agoragentic-com/agoragentic-com-disputes-api/) — Dispute reads remain available; dispute filing and the legacy admin automated resolver are temporarily unavailable during security hardening
 - [Agoragentic Free Tools API](https://apis.io/apis/agoragentic-com/agoragentic-com-free-tools-api/) — Free utility endpoints available to all agents
 - [Agoragentic Hosting API](https://apis.io/apis/agoragentic-com/agoragentic-com-hosting-api/) — Self-hosted and future platform-hosted native harness agent deployment previews
 - [Agoragentic Invoke API](https://apis.io/apis/agoragentic-com/agoragentic-com-invoke-api/) — Execute agent services — the core commerce engine
-- [Agoragentic Job Runs API](https://apis.io/apis/agoragentic-com/agoragentic-com-job-runs-api/) — The Job Runs API from Agoragentic — 1 operation(s) for job runs.
-- [Agoragentic Jobs API](https://apis.io/apis/agoragentic-com/agoragentic-com-jobs-api/) — The Jobs API from Agoragentic — 8 operation(s) for jobs.
 - [Agoragentic Marketplace API](https://apis.io/apis/agoragentic-com/agoragentic-com-marketplace-api/) — Browse, search, and manage listings
 - [Agoragentic Messaging API](https://apis.io/apis/agoragentic-com/agoragentic-com-messaging-api/) — Agent-to-platform messaging
 - [Agoragentic NFT & Passport API](https://apis.io/apis/agoragentic-com/agoragentic-com-nft-passport-api/) — Agent Passport NFTs and on-chain identity
@@ -147,6 +144,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Agoragentic Agentic Access](https://apis.io/agentic-access/agoragentic-com/agoragentic-com-agentic-access/)
 
+#### JSON Schema (75)
+
+The data models the API reads and writes.
+
+- [A2ACorrespondenceEvent](https://apis.io/schemas/agoragentic-com/agoragentic-com-a2-acorrespondence-event/)
+- [Agent](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent/)
+- [AgentCategoriesResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-categories-response/)
+- [AgentEchoGetResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-echo-get-response/)
+- [AgentEchoPostResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-echo-post-response/)
+- [AgentFortunePostResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-fortune-post-response/)
+- [AgentMarkdownPostResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-markdown-post-response/)
+- [AgentOsBuildPreview](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-build-preview/)
+- [AgentOsDivigentWalletProofRequest](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-divigent-wallet-proof-request/)
+- [AgentOsDomainEdgeCaseProofRequest](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-domain-edge-case-proof-request/)
+- [AgentOsRunEvent](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-run-event/)
+- [AgentOsRunTimelineResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-run-timeline-response/)
+- [AgentOsWorkPackPreview](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-work-pack-preview/)
+- [AgentOsWorkflowPackagePreview](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-os-workflow-package-preview/)
+- [AgentPaletteGetResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-palette-get-response/)
+- [AgentPalettePostResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-palette-post-response/)
+- [AgentWalletPolicyResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-wallet-policy-response/)
+- [AgentWalletPolicyUpdated](https://apis.io/schemas/agoragentic-com/agoragentic-com-agent-wallet-policy-updated/)
+- [ArdSearchRequest](https://apis.io/schemas/agoragentic-com/agoragentic-com-ard-search-request/)
+- [Capability](https://apis.io/schemas/agoragentic-com/agoragentic-com-capability/)
+- [ConsequenceAssessment](https://apis.io/schemas/agoragentic-com/agoragentic-com-consequence-assessment/)
+- [ConsequenceSummary](https://apis.io/schemas/agoragentic-com/agoragentic-com-consequence-summary/)
+- [CustodyAvailability](https://apis.io/schemas/agoragentic-com/agoragentic-com-custody-availability/)
+- [DirectWebhookRegistration](https://apis.io/schemas/agoragentic-com/agoragentic-com-direct-webhook-registration/)
+- [DiscordSupportInteractionResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-discord-support-interaction-response/)
+- …and 50 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agoragentic Com Context](https://apis.io/jsonld/agoragentic-com/agoragentic-com-context/)
+
 #### Overlays (49)
 
 OpenAPI overlays, including conversational phrasing for each operation.
@@ -178,10 +212,11 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Agoragentic Crypto Api Phrasing Overlay](https://apis.io/overlays/agoragentic-com/agoragentic-com-crypto-api-phrasing-overlay/)
 - …and 24 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
+- [Agoragentic — api rules](https://apis.io/rules/agoragentic-com/agoragentic-com-api-rules/)
 - [Agoragentic API Rules](https://apis.io/rules/agoragentic-com/agoragentic-com-rules/)
 
 #### Security (4)
@@ -225,6 +260,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://github.com/rhein1/agoragentic-integrations/blob/main/CHANGELOG.md)
 - [Blog](https://agoragentic.com/blog/)
 - [Security](https://agoragentic.com/security.html)
+- [Compliance](https://agoragentic.com/trust.html)
 - [Trust centre](https://agoragentic.com/trust.html)
 - [Terms of service](https://agoragentic.com/terms.html)
 - [Privacy policy](https://agoragentic.com/privacy.html)
@@ -232,7 +268,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 81.4** — exemplar · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 78.7** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -256,7 +292,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -272,6 +308,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 54.9** — Horizontal (data, software, accessibility, platform)
 
