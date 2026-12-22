@@ -144,7 +144,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Agoragentic Agentic Access](https://apis.io/agentic-access/agoragentic-com/agoragentic-com-agentic-access/)
 
-#### JSON Schema (75)
+#### JSON Schema (79)
 
 The data models the API reads and writes.
 
@@ -173,7 +173,7 @@ The data models the API reads and writes.
 - [CustodyAvailability](https://apis.io/schemas/agoragentic-com/agoragentic-com-custody-availability/)
 - [DirectWebhookRegistration](https://apis.io/schemas/agoragentic-com/agoragentic-com-direct-webhook-registration/)
 - [DiscordSupportInteractionResponse](https://apis.io/schemas/agoragentic-com/agoragentic-com-discord-support-interaction-response/)
-- …and 50 more published on APIs.io
+- …and 54 more published on APIs.io
 
 #### JSON-LD (1)
 
